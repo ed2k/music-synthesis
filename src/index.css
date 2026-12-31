@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #111214;
+    color: #eae8e3;
+    font-family: var(--font-sans);
+  }
+
+  /* Custom precision lab range slider */
+  input[type="range"].studio-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+    height: 20px;
+  }
+
+  input[type="range"].studio-slider:focus-visible {
+    outline: 1px solid #f59e0b;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  input[type="range"].studio-slider::-webkit-slider-runnable-track {
+    height: 2px;
+    background: #2f333a;
+    border-radius: 1px;
+  }
+
+  input[type="range"].studio-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 10px;
+    height: 14px;
+    border-radius: 2px;
+    background: #f59e0b;
+    margin-top: -6px;
+    border: 1px solid #111214;
+    transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  input[type="range"].studio-slider:hover::-webkit-slider-thumb {
+    transform: scaleY(1.15);
+    background: #fbbf24;
+  }
+
+  input[type="range"].studio-slider::-moz-range-track {
+    height: 2px;
+    background: #2f333a;
+    border-radius: 1px;
+  }
+
+  input[type="range"].studio-slider::-moz-range-thumb {
+    width: 10px;
+    height: 14px;
+    border-radius: 2px;
+    background: #f59e0b;
+    border: 1px solid #111214;
+  }
+
+  /* Subtle dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #111214;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2c3036;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3f444d;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Resonance",
+  "description": "A physics-based music and sound effects studio where every instrument, vocal tract, drum, and sound effect is computed procedurally from mathematical models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
